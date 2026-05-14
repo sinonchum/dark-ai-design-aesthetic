@@ -1,0 +1,47 @@
+/*
+ * Color System
+ * Drop this into your :root and you have the full palette.
+ * Usage: bg-[var(--surface)], text-[var(--text-primary)], etc.
+ */
+
+:root {
+  /* ── Backgrounds ── */
+  --bg-deep:        #0a0e1a;   /* page background — near-black navy */
+  --bg-surface:     #111827;   /* cards, inputs, elevated surfaces */
+  --bg-elevated:    #0f1729;   /* hover states, deep-dive cards */
+  --bg-hover:       #1a1f2e;   /* secondary surface, dropdowns */
+
+  /* ── Text ── */
+  --text-primary:   #e8eaed;   /* headings, body */
+  --text-secondary: #8892a4;   /* descriptions, labels */
+  --text-muted:     #8892a4;   /* same as secondary — keep consistent */
+  --text-inverse:   #0b1a2e;   /* text on white/primary buttons */
+
+  /* ── Accent (single color, use opacities for scale) ── */
+  --accent:         #00d4ff;   /* cyan — the ONLY accent */
+  --accent-5:       rgba(0, 212, 255, 0.05);
+  --accent-10:      rgba(0, 212, 255, 0.10);
+  --accent-15:      rgba(0, 212, 255, 0.15);
+  --accent-20:      rgba(0, 212, 255, 0.20);
+  --accent-30:      rgba(0, 212, 255, 0.30);
+  --accent-40:      rgba(0, 212, 255, 0.40);
+  --accent-60:      rgba(0, 212, 255, 0.60);
+
+  /* ── Borders ── */
+  --border-subtle:  rgba(255, 255, 255, 0.06);   /* default border */
+  --border-light:   rgba(255, 255, 255, 0.10);   /* inputs, disabled */
+  --border-medium:  rgba(255, 255, 255, 0.15);   /* buttons */
+  --border-strong:  rgba(255, 255, 255, 0.20);   /* emphasis */
+
+  /* ── Status ── */
+  --success:        #22c55e;
+  --success-15:     rgba(34, 197, 94, 0.15);
+  --error:          #ef4444;
+  --error-15:       rgba(239, 68, 68, 0.15);
+  --warning:        #f59e0b;
+  --warning-10:     rgba(245, 158, 11, 0.10);
+
+  /* ── Overlays ── */
+  --overlay-light:  rgba(0, 0, 0, 0.40);
+  --overlay-heavy:  rgba(0, 0, 0, 0.60);
+}

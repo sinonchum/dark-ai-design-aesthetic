@@ -1,0 +1,67 @@
+/*
+ * Effects: Borders, Shadows, Radius, Animations
+ */
+
+/* ── Border Radius ──
+ *
+ * DEFAULT: rounded-none (0px) — everywhere.
+ * This is the defining characteristic of the aesthetic.
+ *
+ * Exceptions:
+ *   rounded      (4px) — dropdowns, small cards
+ *   rounded-full — dots, avatars, progress fills
+ *
+ * Never use rounded-lg, rounded-xl, or rounded-2xl on app components.
+ * Those belong to the UI library (shadcn), not the design layer.
+ */
+
+/* ── Shadows ──
+ *
+ * Minimal. Background contrast does the heavy lifting.
+ *
+ * shadow-lg    — floating buttons, drawers
+ * shadow-xl    — dropdowns, popups
+ * shadow-2xl   — modals, confirm dialogs
+ *
+ * No shadows on cards, inputs, or panels.
+ */
+
+/* ── Transitions ──
+ *
+ * transition-colors   — every interactive element (default)
+ * transition-all      — floating elements, progress bars
+ * transition-transform — hover scales (markers, avatars)
+ * duration-150        — fast feedback
+ * duration-200        — standard
+ * duration-300        — state transitions (sync status)
+ */
+
+/* ── Keyframes ── */
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in-right {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes pulse-dot {
+  0%, 80%, 100% { opacity: 0.3; }
+  40%           { opacity: 1; }
+}
+
+@keyframes stream-line {
+  0%   { width: 0%;   opacity: 0; }
+  50%  { width: 60%;  opacity: 1; }
+  100% { width: 100%; opacity: 0; }
+}
+
+/*
+ * Tailwind:
+ *   animate-fade-in         — 250ms ease-out
+ *   animate-slide-in-right  — 250ms ease-out
+ *   animate-spin            — loading spinner
+ */

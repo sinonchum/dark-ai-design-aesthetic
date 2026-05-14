@@ -1,0 +1,30 @@
+/*
+ * Spacing System
+ * Compact, tight, purposeful.
+ */
+
+/*
+ * Gap Scale (most → least common):
+ *   gap-4   (16px) — section spacing
+ *   gap-3   (12px) — component groups
+ *   gap-2   (8px)  — inline elements
+ *   gap-1.5 (6px)  — tight groups (header buttons)
+ *   gap-1   (4px)  — minimal
+ *
+ * Padding Scale:
+ *   px-3 / py-2.5   — buttons
+ *   px-3.5 / py-3   — cards
+ *   px-4 / py-3     — mobile container
+ *   px-5 / py-4     — desktop container
+ *
+ * Height Scale (buttons/inputs):
+ *   h-7   (28px) — stepper
+ *   h-8   (32px) — compact action
+ *   h-9   (36px) — STANDARD button height
+ *   h-10  (40px) — prominent action
+ *   h-11  (44px) — mobile header
+ *   h-12  (48px) — desktop header
+ *
+ * Rule: ALL buttons in a row must share the same height.
+ * Use explicit h-* instead of py-* padding for sizing.
+ */
